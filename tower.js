@@ -17,6 +17,10 @@ class Tower {
         let towerSizeY = (towerSquareSizeY + 1) * conversionFactor
         let towerX = this.xCoordinate - (((mapSquareSizeX + 1) / 2) + this.xOffset) * conversionFactor
         let towerY = this.yCoordinate - (((towerSquareSizeY + 1) / 2) + this.yOffset) * conversionFactor
+        if(this.number == 11){
+            console.log(towerX)
+            console.log(towerY)
+        }
         image(towerSprites[this.number],towerX,towerY, towerSizeX, towerSizeY,20,25,130,130)
     }
     //The update function is in the parent class because it is the same for all towers, except the Money Tower
@@ -194,27 +198,6 @@ class RailgunTower extends Tower{
     }
 }
 
-class RepairTower extends Tower{
-    constructor(x,y){
-        super(x,y)
-        this.number = 13
-        this.hitbox = 93 * conversionFactor
-        this.attackSpeed = 1500
-        this.attackRadius = mapSquareSizeX
-        this.xOffset = -7.5 * conversionFactor
-        this.yOffset = 5 * conversionFactor
-    }
-}
-
-class ShieldTower extends Tower{
-    constructor(x,y){
-        super(x,y)
-        this.number = 14
-        this.hitbox = 93 * conversionFactor
-        this.attackSpeed = 1500
-        this.attackRadius = mapSquareSizeX
-    }
-}
 
 class SniperTower extends Tower{
     constructor(x,y){
@@ -235,5 +218,27 @@ class TeslaTower extends Tower{
         this.damage = 20
         this.attackSpeed = 1000
         this.attackRadius = mapSquareSizeX * 1.75
+    }
+}
+
+class RepairTower extends Tower{
+    constructor(x,y){
+        super(x,y)
+        this.number = 13
+        this.hitbox = 93 * conversionFactor
+        this.attackSpeed = 1500
+        this.attackRadius = mapSquareSizeX
+        this.xOffset = -7.5 * conversionFactor
+        this.yOffset = 5 * conversionFactor
+    }
+}
+
+class ShieldTower extends Tower{
+    constructor(x,y){
+        super(x,y)
+        this.number = 14
+        this.hitbox = 93 * conversionFactor
+        this.attackSpeed = 1500
+        this.attackRadius = mapSquareSizeX
     }
 }
