@@ -17,10 +17,6 @@ class Tower {
         let towerSizeY = (towerSquareSizeY + 1) * conversionFactor
         let towerX = this.xCoordinate - (((mapSquareSizeX + 1) / 2) + this.xOffset) * conversionFactor
         let towerY = this.yCoordinate - (((towerSquareSizeY + 1) / 2) + this.yOffset) * conversionFactor
-        if(this.number == 11){
-            console.log(towerX)
-            console.log(towerY)
-        }
         image(towerSprites[this.number],towerX,towerY, towerSizeX, towerSizeY,20,25,130,130)
     }
     //The update function is in the parent class because it is the same for all towers, except the Money Tower
