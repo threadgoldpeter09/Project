@@ -1,3 +1,4 @@
+//Initialise variables
 let boardSizeX = 13
 let boardSizeY = 13
 let mapSquareSizeX
