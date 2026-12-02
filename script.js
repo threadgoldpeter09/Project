@@ -122,7 +122,7 @@ async function setup(){
     towerSprites[8] = await loadImage('Wavebreaker_Towers/Mortar_Tower.png')
     towerSprites[9] = await loadImage('Wavebreaker_Towers/plasma_Tower.png')
     towerSprites[10] = await loadImage('Wavebreaker_Towers/Railgun_Tower.png')
-    towerSprites[11] = await loadImage('Wavebreaker_Towers/Sniper_Tower.png')
+    towerSprites[11] = await loadImage('Wavebreaker_Towers/Sniper_tower.png')
     towerSprites[12] = await loadImage('Wavebreaker_Towers/tesla_Tower.png')
     towerSprites[13] = await loadImage('Wavebreaker_Towers/Repair_Tower.png')
     towerSprites[14] = await loadImage('Wavebreaker_Towers/Shield_Tower.png')
